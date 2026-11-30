@@ -1,6 +1,6 @@
 ﻿[Adblock Plus 3.18]
 ! Title: 👸 Anti-"FіМ and MLP G6" List
-! Version: 16November2026v1
+! Version: 30November2026v1
 ! Expires: 5 days
 ! Description: Do you feel that Friendship is Magic overstayed its welcome? Here's a list that'll let you keep more of a distance to it.
 ! Motivation: You probably think that I'm one of those "Men shouldn't watch My Little Pony" fools? Nope, on the contrary. Being a fulltime viewer of actual preschool cartoons (read: Nella the Princess Knight, The Dog & Pony Show, Isadora Moon, etc.), and have therefore seen just how staggeringly irrational that bronies can act towards them, I consider bronies to be fakers who preach hatred, destruction, and clan mentality, and I strongly regret that I was once one of them, many years ago.
@@ -2544,6 +2544,8 @@ dailymotion.com#?#[class*=__videoCard___]:has-text(Twilight):has-text(/proteg/i)
 dailymotion.com#?#[class*=__videoCard___]:has-text(Somnambula)
 dailymotion.com#?#[class*=__videoCard___]:has-text(/Ar\ia\sBlaze/i)
 dailymotion.com#?#[class*=__videoCard___]:has-text(/Wonderbolt/i)
+! https://www•dailymotion•com/video/x99ab9y (30/11/2026)
+www.dailymotion.com##li[class^=DiscoveryVideoSection__noBorderRight]:has-text(/^.*(Equestria Girls|Friendship is Magic| FiM |flutterbat| Pony Life|princ.*twil|trixie.*twil|Were Going For A Ride).*$/i)
 
 ! Weasyl
 weasyl.com##a[href$="/pone"]
